@@ -29,4 +29,4 @@ The fixed binary still reports the old `box` / `text` / `b` JSX errors until `--
 
 ## Related Issue
 
-TBD
+https://github.com/Effect-TS/tsgo/issues/14
