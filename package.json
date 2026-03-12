@@ -1,0 +1,19 @@
+{
+  "name": "effect-tsgo-stale-jsx-diagnostics",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "repro": "bash ./repro.sh"
+  },
+  "dependencies": {
+    "@opentui/core": "0.1.74",
+    "@opentui/react": "0.1.74",
+    "react": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "25.3.3",
+    "@types/react": "19.2.7"
+  }
+}
+
